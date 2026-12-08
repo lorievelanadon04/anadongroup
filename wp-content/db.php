@@ -1,4 +1,3 @@
-
 <?php
 
 class Aiven_SSL_WPDB extends wpdb {
